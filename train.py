@@ -106,6 +106,10 @@ def training(dataset, opt, pipe, testing_iterations, saving_iterations):
         gt_image = viewpoint_cam.original_image.cuda()
         Ll1 = l1_loss(image, gt_image)
         loss = (1.0 - opt.lambda_dssim) * Ll1 + opt.lambda_dssim * (1.0 - ssim(image, gt_image))
+        if deform.use_gate and iteration >= opt.warm_up and deform.last_gate is not None:
+            ramp = min(1.0, (iteration - opt.warm_up) / 5000.0)
+            lam = float(os.environ.get("SPLATWISE_LAMBDA", "0.01"))
+            loss = loss + lam * ramp * deform.last_gate.mean()
         loss.backward()
 
         iter_end.record()
@@ -116,6 +120,10 @@ def training(dataset, opt, pipe, testing_iterations, saving_iterations):
         with torch.no_grad():
             # Progress bar
             ema_loss_for_log = 0.4 * loss.item() + 0.6 * ema_loss_for_log
+            if deform.use_gate and deform.last_gate is not None and iteration % 1000 == 0:
+                g = deform.last_gate.detach().flatten()
+                q = torch.quantile(g, torch.tensor([0.05, 0.25, 0.5, 0.75, 0.95], device=g.device))
+                print(f"\n[GATE it={iteration}] mean={g.mean().item():.3f} std={g.std().item():.3f} q05/25/50/75/95={[round(v, 3) for v in q.tolist()]} closed(<0.05)={(g < 0.05).float().mean().item()*100:.1f}%")
             if iteration % 10 == 0:
                 progress_bar.set_postfix({"Loss": f"{ema_loss_for_log:.{7}f}"})
                 progress_bar.update(10)
