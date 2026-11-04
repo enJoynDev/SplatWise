@@ -11,3 +11,8 @@ skip<0.02: 58% skipped, 90.4 FPS, PSNR 41.65
 skip<0.03: 64% skipped, 98.4 FPS, PSNR 41.06
 skip<0.05: 69% skipped, 110.7 FPS, PSNR 39.19
 Note: single run, FPS approx +/-10%
+
+## Controlled memory test (bouncingballs, 16k iters, torch peak allocated)
+baseline: 2320 MiB used (5238 reserved)
+gated:    2458 MiB used (5210 reserved)
+Conclusion: no VRAM saving; gate adds ~6%. nvidia-smi numbers reflect allocator caching, not model size.
