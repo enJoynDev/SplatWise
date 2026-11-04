@@ -16,3 +16,9 @@ Note: single run, FPS approx +/-10%
 baseline: 2320 MiB used (5238 reserved)
 gated:    2458 MiB used (5210 reserved)
 Conclusion: no VRAM saving; gate adds ~6%. nvidia-smi numbers reflect allocator caching, not model size.
+
+## T-Rex (40k)
+baseline PSNR 38.02 SSIM 0.9932 LPIPS 0.0102, 40.4 FPS
+gated    PSNR 37.52 SSIM 0.9925 LPIPS 0.0107, 37.9 FPS
+gated+skip(0.02): PSNR 37.51, 53.1 FPS (33% skipped)
+gate: 41.2% closed, 53.6% open; baseline static check 44.4% (<5% of p95 motion)
