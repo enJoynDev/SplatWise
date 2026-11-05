@@ -10,3 +10,4 @@ screenshots
 output/
 *.log
 *.zip
+data/

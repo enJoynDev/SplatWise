@@ -1,0 +1,13 @@
+Looking for config file in output/base_trex/cfg_args
+Config file found: output/base_trex/cfg_args
+Loading trained model at iteration 40000 [05/11 01:21:52]
+Found transforms_train.json file, assuming Blender data set! [05/11 01:21:52]
+Reading Training Transforms [05/11 01:21:52]
+Reading Test Transforms [05/11 01:21:57]
+Loading Training Cameras [05/11 01:21:57]
+Loading Test Cameras [05/11 01:21:58]
+Gaussians=95780  p95 max-motion=0.3694 [05/11 01:21:59]
+STATIC motion<0.01*p95: 0.0% [05/11 01:21:59]
+STATIC motion<0.02*p95: 23.6% [05/11 01:21:59]
+STATIC motion<0.05*p95: 44.4% [05/11 01:21:59]
+STATIC motion<0.10*p95: 45.6% [05/11 01:21:59]

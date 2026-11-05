@@ -1,0 +1,12 @@
+Looking for config file in output/gate_standup/cfg_args
+Config file found: output/gate_standup/cfg_args
+Rendering output/gate_standup
+Loading trained model at iteration 40000 [04/11 23:00:34]
+Found transforms_train.json file, assuming Blender data set! [04/11 23:00:34]
+Reading Training Transforms [04/11 23:00:34]
+Reading Test Transforms [04/11 23:00:37]
+Loading Training Cameras [04/11 23:00:37]
+Loading Test Cameras [04/11 23:00:38]
+Rendering progress:   0%|          | 0/20 [00:00<?, ?it/s]Rendering progress:   5%|▌         | 1/20 [00:00<00:01,  9.86it/s]Rendering progress:  15%|█▌        | 3/20 [00:00<00:01, 11.84it/s]Rendering progress:  25%|██▌       | 5/20 [00:00<00:01, 11.96it/s]Rendering progress:  35%|███▌      | 7/20 [00:00<00:01, 12.80it/s]Rendering progress:  45%|████▌     | 9/20 [00:00<00:00, 13.15it/s]Rendering progress:  55%|█████▌    | 11/20 [00:00<00:00, 13.69it/s]Rendering progress:  65%|██████▌   | 13/20 [00:00<00:00, 13.56it/s]Rendering progress:  75%|███████▌  | 15/20 [00:01<00:00, 12.78it/s]Rendering progress:  85%|████████▌ | 17/20 [00:01<00:00, 12.49it/s]Rendering progress:  95%|█████████▌| 19/20 [00:01<00:00, 12.14it/s]Rendering progress: 100%|██████████| 20/20 [00:01<00:00, 12.45it/s]
+Rendering progress:   0%|          | 0/20 [00:00<?, ?it/s]Rendering progress:  65%|██████▌   | 13/20 [00:00<00:00, 124.68it/s]Rendering progress: 100%|██████████| 20/20 [00:00<00:00, 124.55it/s]
+Test FPS: [1;35m125.22005[0m, Num. of GS: 28778 [04/11 23:00:40]

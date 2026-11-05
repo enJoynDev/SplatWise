@@ -1,0 +1,16 @@
+/home/pengwin/miniconda3/envs/gs4d/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/pengwin/miniconda3/envs/gs4d/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/pengwin/miniconda3/envs/gs4d/lib/python3.9/site-packages/lpips/weights/v0.1/vgg.pth
+
+Scene: output/gate_hook
+Method: ours_40000
+Metric evaluation progress:   0%|          | 0/20 [00:00<?, ?it/s]/home/pengwin/miniconda3/envs/gs4d/lib/python3.9/site-packages/torch/nn/modules/conv.py:459: UserWarning: Applied workaround for CuDNN issue, install nvrtc.so (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:80.)
+  return F.conv2d(input, weight, bias, self.stride,
+Metric evaluation progress:   5%|▌         | 1/20 [00:00<00:04,  4.17it/s]Metric evaluation progress:  15%|█▌        | 3/20 [00:00<00:01,  9.43it/s]Metric evaluation progress:  25%|██▌       | 5/20 [00:00<00:01,  8.94it/s]Metric evaluation progress:  35%|███▌      | 7/20 [00:00<00:01,  8.80it/s]Metric evaluation progress:  40%|████      | 8/20 [00:00<00:01,  8.74it/s]Metric evaluation progress:  45%|████▌     | 9/20 [00:01<00:01,  8.72it/s]Metric evaluation progress:  50%|█████     | 10/20 [00:01<00:01,  8.64it/s]Metric evaluation progress:  55%|█████▌    | 11/20 [00:01<00:01,  8.63it/s]Metric evaluation progress:  60%|██████    | 12/20 [00:01<00:00,  8.62it/s]Metric evaluation progress:  65%|██████▌   | 13/20 [00:01<00:00,  8.62it/s]Metric evaluation progress:  70%|███████   | 14/20 [00:01<00:00,  8.62it/s]Metric evaluation progress:  75%|███████▌  | 15/20 [00:01<00:00,  8.61it/s]Metric evaluation progress:  80%|████████  | 16/20 [00:01<00:00,  8.62it/s]Metric evaluation progress:  85%|████████▌ | 17/20 [00:01<00:00,  8.61it/s]Metric evaluation progress:  90%|█████████ | 18/20 [00:02<00:00,  8.60it/s]Metric evaluation progress:  95%|█████████▌| 19/20 [00:02<00:00,  8.56it/s]Metric evaluation progress: 100%|██████████| 20/20 [00:02<00:00,  8.58it/s]Metric evaluation progress: 100%|██████████| 20/20 [00:02<00:00,  8.55it/s]
+  SSIM :    0.9848863
+  PSNR :   36.6858749
+  LPIPS:    0.0174859
+
