@@ -1,0 +1,12 @@
+Looking for config file in output/gate_trex/cfg_args
+Config file found: output/gate_trex/cfg_args
+Rendering output/gate_trex
+Loading trained model at iteration 40000 [05/11 01:22:31]
+Found transforms_train.json file, assuming Blender data set! [05/11 01:22:31]
+Reading Training Transforms [05/11 01:22:31]
+Reading Test Transforms [05/11 01:22:35]
+Loading Training Cameras [05/11 01:22:36]
+Loading Test Cameras [05/11 01:22:36]
+Rendering progress:   0%|          | 0/20 [00:00<?, ?it/s]Rendering progress:   5%|▌         | 1/20 [00:00<00:02,  7.50it/s]Rendering progress:  15%|█▌        | 3/20 [00:00<00:01,  9.85it/s]Rendering progress:  20%|██        | 4/20 [00:00<00:01,  9.89it/s]Rendering progress:  30%|███       | 6/20 [00:00<00:01, 10.38it/s]Rendering progress:  40%|████      | 8/20 [00:00<00:01, 10.48it/s]Rendering progress:  50%|█████     | 10/20 [00:00<00:00, 10.46it/s]Rendering progress:  60%|██████    | 12/20 [00:01<00:00, 10.70it/s]Rendering progress:  70%|███████   | 14/20 [00:01<00:00, 10.87it/s]Rendering progress:  80%|████████  | 16/20 [00:01<00:00, 10.90it/s]Rendering progress:  90%|█████████ | 18/20 [00:01<00:00, 10.78it/s]Rendering progress: 100%|██████████| 20/20 [00:01<00:00, 10.49it/s]Rendering progress: 100%|██████████| 20/20 [00:01<00:00, 10.48it/s]
+Rendering progress:   0%|          | 0/20 [00:00<?, ?it/s]Rendering progress:  30%|███       | 6/20 [00:00<00:00, 51.78it/s]Rendering progress:  60%|██████    | 12/20 [00:00<00:00, 51.53it/s]Rendering progress:  90%|█████████ | 18/20 [00:00<00:00, 52.79it/s]Rendering progress: 100%|██████████| 20/20 [00:00<00:00, 52.63it/s]
+Test FPS: [1;35m53.07208[0m, Num. of GS: 96883 [05/11 01:22:39]

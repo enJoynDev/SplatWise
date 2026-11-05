@@ -1,0 +1,30 @@
+THR 0.005
+Test FPS: [1;35m54.67460[0m, Num. of GS: 75050 [04/11 12:29:23]
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+  SSIM :    0.9957541
+  PSNR :   41.9689827
+  LPIPS:    0.0085731
+THR 0.01
+Test FPS: [1;35m71.70216[0m, Num. of GS: 75050 [04/11 12:29:37]
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+  SSIM :    0.9957468
+  PSNR :   41.9424515
+  LPIPS:    0.0085938
+THR 0.02
+Test FPS: [1;35m90.35748[0m, Num. of GS: 75050 [04/11 12:29:50]
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+  SSIM :    0.9956411
+  PSNR :   41.6507072
+  LPIPS:    0.0086500
+THR 0.03
+Test FPS: [1;35m98.38501[0m, Num. of GS: 75050 [04/11 12:30:05]
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+  SSIM :    0.9953707
+  PSNR :   41.0592079
+  LPIPS:    0.0088364
+THR 0.05
+Test FPS: [1;35m110.73992[0m, Num. of GS: 75050 [04/11 12:30:18]
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+  SSIM :    0.9940470
+  PSNR :   39.1870651
+  LPIPS:    0.0105019

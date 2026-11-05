@@ -1,0 +1,9 @@
+Setting up [LPIPS] perceptual loss: trunk [vgg], v[0.1], spatial [off]
+Loading model from: /home/pengwin/miniconda3/envs/gs4d/lib/python3.9/site-packages/lpips/weights/v0.1/vgg.pth
+
+Scene: output/baseline_jumpingjacks
+Method: ours_40000
+  SSIM :    0.9892778
+  PSNR :   37.4278793
+  LPIPS:    0.0140571
+

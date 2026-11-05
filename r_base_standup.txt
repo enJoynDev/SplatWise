@@ -1,0 +1,12 @@
+Looking for config file in output/base_standup/cfg_args
+Config file found: output/base_standup/cfg_args
+Rendering output/base_standup
+Loading trained model at iteration 40000 [04/11 23:00:46]
+Found transforms_train.json file, assuming Blender data set! [04/11 23:00:46]
+Reading Training Transforms [04/11 23:00:46]
+Reading Test Transforms [04/11 23:00:49]
+Loading Training Cameras [04/11 23:00:50]
+Loading Test Cameras [04/11 23:00:51]
+Rendering progress:   0%|          | 0/20 [00:00<?, ?it/s]Rendering progress:  10%|█         | 2/20 [00:00<00:01, 11.61it/s]Rendering progress:  20%|██        | 4/20 [00:00<00:01, 12.08it/s]Rendering progress:  30%|███       | 6/20 [00:00<00:01, 12.60it/s]Rendering progress:  40%|████      | 8/20 [00:00<00:00, 13.16it/s]Rendering progress:  50%|█████     | 10/20 [00:00<00:00, 13.31it/s]Rendering progress:  60%|██████    | 12/20 [00:00<00:00, 13.83it/s]Rendering progress:  70%|███████   | 14/20 [00:01<00:00, 12.98it/s]Rendering progress:  80%|████████  | 16/20 [00:01<00:00, 12.46it/s]Rendering progress:  90%|█████████ | 18/20 [00:01<00:00, 12.29it/s]Rendering progress: 100%|██████████| 20/20 [00:01<00:00, 11.81it/s]Rendering progress: 100%|██████████| 20/20 [00:01<00:00, 12.45it/s]
+Rendering progress:   0%|          | 0/20 [00:00<?, ?it/s]Rendering progress:  65%|██████▌   | 13/20 [00:00<00:00, 127.21it/s]Rendering progress: 100%|██████████| 20/20 [00:00<00:00, 126.84it/s]
+Test FPS: [1;35m127.43893[0m, Num. of GS: 29212 [04/11 23:00:52]

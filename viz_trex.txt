@@ -1,0 +1,17 @@
+Looking for config file in output/gate_trex/cfg_args
+Config file found: output/gate_trex/cfg_args
+Loading trained model at iteration 40000 [05/11 00:33:18]
+Found transforms_train.json file, assuming Blender data set! [05/11 00:33:18]
+Reading Training Transforms [05/11 00:33:18]
+Reading Test Transforms [05/11 00:33:23]
+Loading Training Cameras [05/11 00:33:23]
+Loading Test Cameras [05/11 00:33:24]
+Gaussians: 96883  mean=0.434  std=0.386 [05/11 00:33:24]
+quantiles 5/25/50/75/95: [0.0, 0.001, 0.768, 0.794, 0.817] [05/11 00:33:24]
+closed(<0.05): 41.2%   open(>0.5): 53.6% [05/11 00:33:24]
+gate<0.005: 28.6% of Gaussians [05/11 00:33:24]
+gate<0.01: 30.4% of Gaussians [05/11 00:33:24]
+gate<0.02: 33.2% of Gaussians [05/11 00:33:24]
+gate<0.03: 36.0% of Gaussians [05/11 00:33:24]
+gate<0.05: 41.2% of Gaussians [05/11 00:33:24]
+Saved 6 images to output/gate_trex/gate_viz [05/11 00:33:25]

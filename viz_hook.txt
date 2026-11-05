@@ -1,0 +1,17 @@
+Looking for config file in output/gate_hook/cfg_args
+Config file found: output/gate_hook/cfg_args
+Loading trained model at iteration 40000 [04/11 22:21:07]
+Found transforms_train.json file, assuming Blender data set! [04/11 22:21:07]
+Reading Training Transforms [04/11 22:21:07]
+Reading Test Transforms [04/11 22:21:09]
+Loading Training Cameras [04/11 22:21:10]
+Loading Test Cameras [04/11 22:21:11]
+Gaussians: 60742  mean=0.773  std=0.090 [04/11 22:21:11]
+quantiles 5/25/50/75/95: [0.626, 0.761, 0.8, 0.821, 0.842] [04/11 22:21:11]
+closed(<0.05): 0.0%   open(>0.5): 97.5% [04/11 22:21:11]
+gate<0.005: 0.0% of Gaussians [04/11 22:21:11]
+gate<0.01: 0.0% of Gaussians [04/11 22:21:11]
+gate<0.02: 0.0% of Gaussians [04/11 22:21:11]
+gate<0.03: 0.0% of Gaussians [04/11 22:21:11]
+gate<0.05: 0.0% of Gaussians [04/11 22:21:11]
+Saved 6 images to output/gate_hook/gate_viz [04/11 22:21:12]

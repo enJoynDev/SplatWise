@@ -1,0 +1,12 @@
+Looking for config file in output/base_trex/cfg_args
+Config file found: output/base_trex/cfg_args
+Rendering output/base_trex
+Loading trained model at iteration 40000 [05/11 01:22:15]
+Found transforms_train.json file, assuming Blender data set! [05/11 01:22:15]
+Reading Training Transforms [05/11 01:22:15]
+Reading Test Transforms [05/11 01:22:21]
+Loading Training Cameras [05/11 01:22:21]
+Loading Test Cameras [05/11 01:22:22]
+Rendering progress:   0%|          | 0/20 [00:00<?, ?it/s]Rendering progress:   5%|▌         | 1/20 [00:00<00:02,  7.99it/s]Rendering progress:  10%|█         | 2/20 [00:00<00:02,  8.43it/s]Rendering progress:  20%|██        | 4/20 [00:00<00:01,  9.48it/s]Rendering progress:  30%|███       | 6/20 [00:00<00:01,  9.79it/s]Rendering progress:  40%|████      | 8/20 [00:00<00:01,  9.93it/s]Rendering progress:  45%|████▌     | 9/20 [00:00<00:01,  9.77it/s]Rendering progress:  50%|█████     | 10/20 [00:01<00:01,  9.82it/s]Rendering progress:  60%|██████    | 12/20 [00:01<00:00, 10.19it/s]Rendering progress:  70%|███████   | 14/20 [00:01<00:00, 10.27it/s]Rendering progress:  80%|████████  | 16/20 [00:01<00:00, 10.38it/s]Rendering progress:  90%|█████████ | 18/20 [00:01<00:00, 10.79it/s]Rendering progress: 100%|██████████| 20/20 [00:01<00:00, 10.64it/s]Rendering progress: 100%|██████████| 20/20 [00:01<00:00, 10.17it/s]
+Rendering progress:   0%|          | 0/20 [00:00<?, ?it/s]Rendering progress:  20%|██        | 4/20 [00:00<00:00, 38.12it/s]Rendering progress:  40%|████      | 8/20 [00:00<00:00, 38.52it/s]Rendering progress:  65%|██████▌   | 13/20 [00:00<00:00, 39.57it/s]Rendering progress:  90%|█████████ | 18/20 [00:00<00:00, 40.02it/s]Rendering progress: 100%|██████████| 20/20 [00:00<00:00, 39.73it/s]
+Test FPS: [1;35m40.35408[0m, Num. of GS: 95780 [05/11 01:22:25]
