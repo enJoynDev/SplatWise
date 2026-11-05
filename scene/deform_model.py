@@ -35,16 +35,27 @@ class DeformModel:
         # turn the gate on for training with:  SPLATWISE_GATE=1 python train.py ...
         self.use_gate = (os.environ.get("SPLATWISE_GATE", "0") == "1") and not is_6dof
         self.last_gate = None
+        self.skip_thr = float(os.environ.get("SPLATWISE_SKIP", "0"))
         self.optimizer = None
         self.spatial_lr_scale = 5
 
     def step(self, xyz, time_emb):
+        if not self.use_gate:
+            return self.deform(xyz, time_emb)
+        g = self.gate(xyz)  # (N, 1)
+        self.last_gate = g
+        if self.skip_thr > 0 and not torch.is_grad_enabled():
+            # inference only: closed Gaussians get zero deformation and skip the network
+            idx = (g.squeeze(-1) >= self.skip_thr).nonzero().squeeze(1)
+            N = xyz.shape[0]
+            dx, dr, ds = self.deform(xyz[idx], time_emb[idx])
+            gm = g[idx]
+            d_xyz = xyz.new_zeros(N, 3).index_put((idx,), dx * gm)
+            d_rotation = xyz.new_zeros(N, 4).index_put((idx,), dr * gm)
+            d_scaling = xyz.new_zeros(N, 3).index_put((idx,), ds * gm)
+            return d_xyz, d_rotation, d_scaling
         d_xyz, d_rotation, d_scaling = self.deform(xyz, time_emb)
-        if self.use_gate:
-            g = self.gate(xyz)  # (N, 1)
-            self.last_gate = g
-            d_xyz, d_rotation, d_scaling = d_xyz * g, d_rotation * g, d_scaling * g
-        return d_xyz, d_rotation, d_scaling
+        return d_xyz * g, d_rotation * g, d_scaling * g
 
     def train_setting(self, training_args):
         l = [

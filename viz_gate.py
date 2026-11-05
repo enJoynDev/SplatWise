@@ -35,6 +35,8 @@ def main(dataset, iteration, pipeline, n_views, stretch):
         print(f"Gaussians: {gf.numel()}  mean={gf.mean():.3f}  std={gf.std():.3f}")
         print(f"quantiles 5/25/50/75/95: {[round(v, 3) for v in q.tolist()]}")
         print(f"closed(<0.05): {(gf < 0.05).float().mean() * 100:.1f}%   open(>0.5): {(gf > 0.5).float().mean() * 100:.1f}%")
+        for t in (0.005, 0.01, 0.02, 0.03, 0.05):
+            print(f"gate<{t}: {(gf < t).float().mean() * 100:.1f}% of Gaussians")
 
         gc = g
         if stretch:  # rescale to full blue-red range (useful when values are bunched together)

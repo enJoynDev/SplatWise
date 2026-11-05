@@ -121,7 +121,7 @@ def training(dataset, opt, pipe, testing_iterations, saving_iterations):
             # Progress bar
             ema_loss_for_log = 0.4 * loss.item() + 0.6 * ema_loss_for_log
             if iteration % 5000 == 0 or iteration == opt.iterations:
-                print(f"\n[MEM it={iteration}] torch_peak={torch.cuda.max_memory_allocated()/2**20:.0f} MiB")
+                print(f"\n[MEM it={iteration}] torch_peak={torch.cuda.max_memory_allocated()/2**20:.0f} MiB reserved_peak={torch.cuda.max_memory_reserved()/2**20:.0f} MiB")
             if deform.use_gate and deform.last_gate is not None and iteration % 1000 == 0:
                 g = deform.last_gate.detach().flatten()
                 q = torch.quantile(g, torch.tensor([0.05, 0.25, 0.5, 0.75, 0.95], device=g.device))
